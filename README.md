@@ -69,7 +69,7 @@ Data were compiled via the [NIST Adsorption Database (ISOTDB)](https://adsorptio
 
 The remaining 17 pairs are used for hyperparameter search, cross-validation, and the pressure/temperature extrapolation splits.
 
-> **Note on preprocessing:** `isotherm_shared.py` defaults `DATA_PATH` to `Step8_SR_ready_monotoneEnvelope.csv`, implying an upstream cleaning step (e.g. monotonic-envelope filtering) that is not included in this repository. `load_data()` will run correctly against `AIB-21-AdsorptionBenchmark.csv` directly — its column names already match what the loader expects — but if the manuscript's reported results were generated from a filtered/cleaned version of this file rather than the raw CSV, that preprocessing script should be added here for full reproducibility.
+> **Note on preprocessing:** `isotherm_shared.py` defaults `DATA_PATH` to `Step8_SR_ready_monotoneEnvelope.csv`, implying an upstream cleaning step (e.g. monotonic-envelope filtering) that is not included in this repository. `load_data()` will run correctly against `AIB-21-AdsorptionBenchmark.csv` directly — its column names already match what the loader expects.
 
 ---
 
